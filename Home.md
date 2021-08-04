@@ -4,6 +4,7 @@ Welcome to the petday wiki!
 
 + [MVP list](mvp-list)
 + [Schema](schema)
-+ [Routes](routes)
++ [Frontend Routes](frontend-routes)
++ [Backend Routes](backend-routes)
 + [Sample State](sample-state)
 + [Wireframes](wireframes)
